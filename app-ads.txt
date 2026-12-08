@@ -1,0 +1,3 @@
+# app-ads.txt for Huster36 Studio
+# Khi bật Google AdMob, bỏ dấu # ở dòng dưới và thay pub-XXXXXXXXXXXXXXXX bằng Publisher ID của bạn:
+# google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
