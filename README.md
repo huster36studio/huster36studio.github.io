@@ -12,7 +12,7 @@ Bộ trang web tĩnh dành cho **Isekai Summoner: Cursed World** (`com.huster36.
 - `styles.css`: Giao diện tối Sapphire & Gold, không dùng cookie hay script theo dõi ngoài.
 
 ## Cập nhật sau khi phát hành
-1. **Email hỗ trợ hiện tại:** `haison0981@gmail.com` (đã điền sẵn trong `index.html`, `privacy.html`, `privacy-vi.html`, `support.html`; có thể đổi bất cứ lúc nào nếu sau này lập email riêng).
+1. **Email hỗ trợ hiện tại:** `parkourpro09811@gmail.com` (đã điền sẵn trong `index.html`, `privacy.html`, `privacy-vi.html`, `support.html`; có thể đổi bất cứ lúc nào nếu sau này lập email riêng).
 2. **AdMob (nếu có gắn quảng cáo):** Mở `app-ads.txt`, bỏ `#` và điền Publisher ID từ AdMob.
 
 ## Đường dẫn điền vào Google Play Console
