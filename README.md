@@ -11,11 +11,11 @@ Bộ trang web tĩnh dành cho **Isekai Summoner: Cursed World** (`com.huster36.
 - `app-ads.txt`: File chờ sẵn cho Google AdMob (chỉ cần điền Publisher ID khi gắn quảng cáo).
 - `styles.css`: Giao diện tối Sapphire & Gold, không dùng cookie hay script theo dõi ngoài.
 
-## 2 chỗ cần cập nhật trước khi phát hành chính thức
-1. **Email hỗ trợ:** Tìm và thay `[PENDING_SUPPORT_EMAIL — update before Play Store launch]` (và bản tiếng Việt tương ứng) trong `privacy.html`, `privacy-vi.html`, `support.html` bằng email hỗ trợ công khai của bạn.
+## Cập nhật sau khi phát hành
+1. **Email hỗ trợ hiện tại:** `haison0981@gmail.com` (đã điền sẵn trong `index.html`, `privacy.html`, `privacy-vi.html`, `support.html`; có thể đổi bất cứ lúc nào nếu sau này lập email riêng).
 2. **AdMob (nếu có gắn quảng cáo):** Mở `app-ads.txt`, bỏ `#` và điền Publisher ID từ AdMob.
 
-## Đường dẫn điền vào Google Play Console (khi triển khai ở tên miền gốc GitHub Pages)
-- **Developer Website:** `https://<ten-repo-root>.github.io/`
-- **Privacy Policy URL:** `https://<ten-repo-root>.github.io/privacy.html`
-- **Data Deletion URL (nếu bật Cloud Save/tài khoản):** `https://<ten-repo-root>.github.io/support.html#data-deletion`
+## Đường dẫn điền vào Google Play Console
+- **Developer Website:** `https://huster36studio.github.io/`
+- **Privacy Policy URL:** `https://huster36studio.github.io/privacy.html`
+- **Data Deletion URL (nếu bật Cloud Save/tài khoản):** `https://huster36studio.github.io/support.html#data-deletion`
