@@ -1,3 +1,2 @@
-# app-ads.txt for Huster36 Studio
-# Khi bật Google AdMob, bỏ dấu # ở dòng dưới và thay pub-XXXXXXXXXXXXXXXX bằng Publisher ID của bạn:
-# google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
+# app-ads.txt for Huster36 Studio (Isekai Summoner: Cursed World)
+google.com, pub-3436158496391557, DIRECT, f08c47fec0942fa0
