@@ -18,6 +18,7 @@
         <a href="index.html">Home</a>
         <a class="active" href="privacy.html">Privacy Policy</a>
         <a href="privacy-vi.html">Bảo mật (VI)</a>
+        <a href="terms.html">Terms</a>
         <a href="support.html">Support</a>
         <a href="credits.html">Licenses</a>
       </nav>
@@ -34,7 +35,7 @@
     <p class="meta-line">
       <strong>App:</strong> Isekai Summoner: Cursed World (<code>com.huster36.isekaisummoner</code>)<br>
       <strong>Developer:</strong> Huster36 Studio<br>
-      <strong>Effective Date:</strong> December 8, 2026
+      <strong>Effective Date:</strong> December 17, 2026
     </p>
 
     <p>
@@ -43,47 +44,62 @@
       or visit our official website.
     </p>
 
-    <h2>1. Information Stored Locally on Your Device</h2>
+    <h2>1. Account, Progression &amp; Local Preferences</h2>
     <p>
-      By default, your game progress (such as unlocked Heroes, Allies, upgrade levels, currencies,
-      inventory, daily rewards, and audio/language settings) is saved locally on your device. We do not
-      require you to create a custom Huster36 Studio account or provide your real name, home address,
-      or phone number to play.
+      To synchronize and validate gameplay progression (such as unlocked Heroes, Allies, Companion Pets,
+      upgrade levels, currencies, inventory, daily rewards, and story progress), the Game creates an
+      anonymous Firebase user identifier (UID) and stores your game profile in Cloud Firestore. Local
+      preferences (such as audio volume, graphics quality, FPS, haptics, and language) and cached session
+      data are stored on your device. You may optionally link a Google or Apple account in
+      <strong>Settings &rarr; Info &amp; Legal</strong> to recover your cloud profile across devices; when
+      you link an account, we receive the platform account identifier and associated email address solely
+      for authentication and account recovery. We never ask for your real home address or phone number.
     </p>
 
     <h2>2. Platform Services &amp; Third-Party SDKs</h2>
     <p>
-      Depending on the features enabled in your version of the Game, we may use trusted third-party
-      services provided by Google and game infrastructure partners. Each provider processes data under
-      its own privacy policy:
+      The Game integrates trusted services provided by Google, Unity, and cloud infrastructure partners.
+      Each provider processes data under its own privacy policy:
     </p>
     <ul>
       <li>
         <strong>Google Play Services &amp; Google Play Billing (In-App Purchases):</strong>
         When you make an optional in-app purchase, payment processing is handled exclusively by Google
-        Play. Huster36 Studio never accesses, collects, or stores your payment card or billing details.
-        We only receive purchase confirmation tokens needed to deliver your virtual items and restore
-        eligible non-consumable purchases.
+        Play (or Apple App Store on iOS). Huster36 Studio never accesses, collects, or stores your payment
+        card or billing details. We receive purchase confirmation tokens and transaction IDs solely to
+        verify receipts, deliver virtual items, prevent duplicate grants, and restore eligible
+        non-consumable purchases.
       </li>
       <li>
-        <strong>Cloud Save (when enabled):</strong>
-        If you sign in to a platform gaming service (such as Google Play Games Services or Unity Gaming
-        Services) to back up your progress, an anonymous player identifier and your game save data are
-        stored to sync progress across devices.
+        <strong>Firebase Authentication, Cloud Firestore &amp; Cloud Functions (Cloud Save &amp; Account Linking):</strong>
+        We use Firebase Authentication (Anonymous, Google Sign-In, and Sign in with Apple) and Cloud
+        Firestore to authenticate sessions, protect progression integrity, and sync your save across
+        devices.
       </li>
       <li>
-        <strong>Crash Diagnostics &amp; Gameplay Analytics (when enabled):</strong>
-        We may use crash reporting and analytics tools (such as Firebase Crashlytics and Firebase
-        Analytics) to collect non-personally-identifying technical diagnostics, including device model,
-        OS version, crash stack traces, app version, and general gameplay events (such as stage
-        completion or performance errors) solely to fix bugs and improve game balance.
+        <strong>Firebase App Check (Play Integrity) &amp; Anti-Fraud:</strong>
+        We use Firebase App Check and Google Play Integrity attestation tokens to verify genuine app
+        installations and protect game servers from abuse and unauthorized tampering.
       </li>
       <li>
-        <strong>Advertising Partners (when enabled):</strong>
-        If optional rewarded ads are enabled in a release, ad networks (such as Google AdMob) may
-        process advertising identifiers (such as Android Advertising ID), IP address, and ad interaction
-        signals to serve and measure ads. Where required by law (for example in the EEA/UK), you will be
-        presented with a consent choice before personalized ads are shown.
+        <strong>Firebase Crashlytics, Firebase Analytics &amp; Firebase Remote Config:</strong>
+        We collect technical diagnostics, crash stack traces, device/OS metadata, approximate location
+        (derived from IP address), app-instance identifiers, and gameplay/purchase analytics events solely
+        to fix bugs, monitor stability, deliver live configuration, and improve game balance.
+      </li>
+      <li>
+        <strong>Google Mobile Ads (AdMob) &amp; UMP Consent:</strong>
+        For optional rewarded video ads, Google Mobile Ads may collect and share device identifiers
+        (including Android Advertising ID), approximate location (IP), ad interactions, and performance
+        diagnostics for ad delivery, measurement, and fraud prevention. Where required by law (such as the
+        EEA, UK, and Switzerland), the Google UMP consent form lets you manage your ad privacy choices,
+        which you can revisit anytime in <strong>Settings &rarr; Info &amp; Legal &rarr; Ad Privacy Options</strong>.
+      </li>
+      <li>
+        <strong>Content Delivery (Play Asset Delivery &amp; Cloudflare R2):</strong>
+        Downloadable game asset bundles are served over HTTPS via Google Play Asset Delivery and
+        Cloudflare R2 content delivery endpoints, which process standard transient network request
+        metadata (such as IP address and requested file path) to deliver updates reliably.
       </li>
     </ul>
     <p>
@@ -92,7 +108,9 @@
       &middot;
       <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Firebase Privacy &amp; Security</a>
       &middot;
-      <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" target="_blank" rel="noopener noreferrer">Unity Privacy Policy</a>.
+      <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" target="_blank" rel="noopener noreferrer">Unity Privacy Policy</a>
+      &middot;
+      <a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener noreferrer">Cloudflare Privacy Policy</a>.
     </p>
 
     <h2>3. How We Use Information</h2>
@@ -114,14 +132,20 @@
     <h2>5. Data Retention, Control &amp; Deletion</h2>
     <ul>
       <li>
-        <strong>Local Save Data:</strong> You can delete all locally stored game data at any time by
-        clearing the app's storage in your Android device settings or uninstalling the Game.
+        <strong>In-App Account &amp; Cloud Data Deletion:</strong> You can permanently delete your game
+        account, Firebase authentication record, and Cloud Firestore progression directly inside the Game
+        at any time via <strong>Settings &rarr; Info &amp; Legal &rarr; Delete Account</strong>. To prevent
+        duplicate receipt fraud and meet accounting/tax obligations, settled store transaction IDs are
+        retained in anonymized form without your account identity.
       </li>
       <li>
-        <strong>Cloud Save &amp; Support Records:</strong> If cloud save is enabled in your version or
-        you have contacted support by email, you may request deletion of your associated cloud save or
-        support correspondence at any time. See our
+        <strong>Web / Email Data Deletion Request:</strong> If you no longer have the Game installed or
+        wish to delete support emails, follow our
         <a href="support.html#data-deletion">Data Deletion Instructions</a>.
+      </li>
+      <li>
+        <strong>Local Device Data:</strong> You can also clear cached local preferences and files anytime
+        via Android Settings &rarr; Apps &rarr; Storage &rarr; Clear Data, or by uninstalling the Game.
       </li>
       <li>
         <strong>Ad Personalization Opt-Out:</strong> You can reset or delete your Android Advertising ID
@@ -156,6 +180,7 @@
       <a href="index.html">Home</a>
       <a href="privacy.html">Privacy Policy (EN)</a>
       <a href="privacy-vi.html">Chính sách bảo mật (VI)</a>
+      <a href="terms.html">Terms of Service</a>
       <a href="support.html">Support &amp; Data Deletion</a>
       <a href="credits.html">Open Source Licenses</a>
     </div>

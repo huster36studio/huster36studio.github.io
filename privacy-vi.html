@@ -18,6 +18,7 @@
         <a href="index.html">Trang chủ</a>
         <a href="privacy.html">Privacy (EN)</a>
         <a class="active" href="privacy-vi.html">Bảo mật (VI)</a>
+        <a href="terms.html">Điều khoản</a>
         <a href="support.html">Hỗ trợ</a>
         <a href="credits.html">Giấy phép</a>
       </nav>
@@ -34,7 +35,7 @@
     <p class="meta-line">
       <strong>Ứng dụng:</strong> Isekai Summoner: Cursed World (<code>com.huster36.isekaisummoner</code>)<br>
       <strong>Nhà phát triển:</strong> Huster36 Studio<br>
-      <strong>Ngày hiệu lực:</strong> 08/12/2026
+      <strong>Ngày hiệu lực:</strong> 17/12/2026
     </p>
 
     <p>
@@ -43,45 +44,61 @@
       hoặc truy cập trang web chính thức của chúng tôi.
     </p>
 
-    <h2>1. Dữ liệu lưu trực tiếp trên thiết bị</h2>
+    <h2>1. Tài khoản, tiến trình chơi &amp; Cài đặt trên thiết bị</h2>
     <p>
-      Mặc định, tiến trình chơi game (Hero, Ally, cấp nâng cấp, tiền tệ trong game, vật phẩm, thưởng
-      hàng ngày và cài đặt âm thanh/ngôn ngữ) được lưu cục bộ ngay trên thiết bị của bạn. Chúng tôi
-      không yêu cầu bạn tạo tài khoản riêng hay cung cấp họ tên thật, địa chỉ nhà hoặc số điện thoại để
-      chơi.
+      Để đồng bộ và xác thực tiến trình chơi game (Hero, Ally, Companion Pet, cấp nâng cấp, tiền tệ trong
+      game, vật phẩm, thưởng hàng ngày và tiến độ cốt truyện), Trò chơi tạo mã người dùng Firebase ẩn danh
+      (UID) và lưu hồ sơ tiến trình của bạn trên Cloud Firestore. Các tùy chọn cục bộ (âm lượng, đồ họa,
+      FPS, rung, ngôn ngữ) và bộ nhớ đệm phiên được lưu ngay trên thiết bị. Bạn có thể tùy chọn liên kết
+      tài khoản Google hoặc Apple trong mục <strong>Cài đặt &rarr; Thông tin &amp; Pháp lý</strong> để sao
+      lưu và khôi phục tiến trình khi đổi máy; khi liên kết, chúng tôi chỉ nhận mã định danh nền tảng và
+      địa chỉ email tương ứng phục vụ đăng nhập và khôi phục tài khoản. Chúng tôi không bao giờ yêu cầu
+      địa chỉ nhà hay số điện thoại.
     </p>
 
     <h2>2. Dịch vụ nền tảng &amp; Đối tác bên thứ ba</h2>
     <p>
-      Tùy theo các tính năng được bật ở từng phiên bản phát hành, Trò chơi có thể tích hợp các dịch vụ
-      uy tín từ Google và đối tác hạ tầng game. Các đối tác này xử lý dữ liệu theo chính sách bảo mật
-      riêng của họ:
+      Trò chơi tích hợp các dịch vụ uy tín từ Google, Unity và đối tác hạ tầng đám mây. Các đối tác này
+      xử lý dữ liệu theo chính sách bảo mật riêng của họ:
     </p>
     <ul>
       <li>
         <strong>Google Play Services &amp; Google Play Billing (Mua hàng trong ứng dụng - IAP):</strong>
-        Mọi giao dịch thanh toán đều do Google Play xử lý trực tiếp. Huster36 Studio không bao giờ thấy,
-        thu thập hay lưu giữ thông tin thẻ thanh toán của bạn; chúng tôi chỉ nhận mã xác nhận giao dịch
-        để trao vật phẩm ảo và khôi phục các gói mua vĩnh viễn hợp lệ.
+        Mọi giao dịch thanh toán đều do Google Play (hoặc Apple App Store trên iOS) xử lý trực tiếp.
+        Huster36 Studio không bao giờ thấy, thu thập hay lưu giữ thông tin thẻ thanh toán của bạn; chúng
+        tôi chỉ nhận mã xác nhận và mã giao dịch để xác thực biên lai, trao vật phẩm ảo, chống trùng lặp
+        và khôi phục các gói mua vĩnh viễn hợp lệ.
       </li>
       <li>
-        <strong>Lưu trữ đám mây - Cloud Save (khi được bật):</strong>
-        Nếu bạn đăng nhập dịch vụ lưu đám mây (như Google Play Games Services hoặc Unity Gaming
-        Services) để đồng bộ tiến trình, hệ thống sẽ lưu mã định danh người chơi ẩn danh cùng dữ liệu
-        tiến trình game của bạn.
+        <strong>Firebase Authentication, Cloud Firestore &amp; Cloud Functions (Lưu đám mây &amp; Liên kết tài khoản):</strong>
+        Chúng tôi sử dụng Firebase Authentication (Ẩn danh, Đăng nhập Google, Đăng nhập Apple) và Cloud
+        Firestore để xác thực phiên, bảo vệ tính toàn vẹn tiến trình và đồng bộ dữ liệu chơi giữa các
+        thiết bị.
       </li>
       <li>
-        <strong>Chẩn đoán lỗi &amp; Phân tích vận hành (khi được bật):</strong>
-        Chúng tôi có thể dùng công cụ báo lỗi và đo lường (như Firebase Crashlytics và Firebase
-        Analytics) để thu thập dữ liệu kỹ thuật không định danh trực tiếp như tên dòng máy, phiên bản
-        Android, nhật ký lỗi crash và sự kiện qua màn nhằm sửa lỗi và cân bằng trò chơi.
+        <strong>Firebase App Check (Play Integrity) &amp; Chống gian lận:</strong>
+        Chúng tôi sử dụng Firebase App Check và mã chứng thực Google Play Integrity để xác minh bản cài
+        hợp lệ và bảo vệ máy chủ trước gian lận hoặc truy cập trái phép.
       </li>
       <li>
-        <strong>Đối tác quảng cáo (khi được bật):</strong>
-        Nếu phiên bản có quảng cáo thưởng tùy chọn, mạng quảng cáo (như Google AdMob) có thể sử dụng mã
-        quảng cáo thiết bị (Android Advertising ID), địa chỉ IP và tín hiệu hiển thị để phục vụ và đo
-        lường quảng cáo. Tại các khu vực luật yêu cầu (như châu Âu/Anh), bạn luôn có hộp thoại lựa chọn
-        đồng ý trước khi bật quảng cáo cá nhân hóa.
+        <strong>Firebase Crashlytics, Firebase Analytics &amp; Firebase Remote Config:</strong>
+        Chúng tôi thu thập nhật ký lỗi crash, thông số thiết bị/hệ điều hành, vị trí ước chừng (từ địa
+        chỉ IP), mã phiên ứng dụng và sự kiện chơi/giao dịch nhằm sửa lỗi, theo dõi độ ổn định, cập nhật
+        cấu hình từ xa và cân bằng trò chơi.
+      </li>
+      <li>
+        <strong>Google Mobile Ads (AdMob) &amp; Hộp thoại đồng ý UMP:</strong>
+        Với quảng cáo video nhận thưởng tùy chọn, Google Mobile Ads có thể thu thập và chia sẻ mã định
+        danh thiết bị (bao gồm Android Advertising ID), vị trí ước chừng (IP), tương tác quảng cáo và dữ
+        liệu hiệu năng để phân phối, đo lường và chống gian lận quảng cáo. Tại khu vực luật yêu cầu (như
+        châu Âu, Anh, Thụy Sĩ), hộp thoại UMP cho phép bạn chọn quyền riêng tư quảng cáo và chỉnh lại bất
+        cứ lúc nào tại <strong>Cài đặt &rarr; Thông tin &amp; Pháp lý &rarr; Tùy chọn quyền riêng tư quảng cáo</strong>.
+      </li>
+      <li>
+        <strong>Phân phối tài nguyên (Play Asset Delivery &amp; Cloudflare R2):</strong>
+        Các gói tài nguyên tải thêm được truyền qua HTTPS từ Google Play Asset Delivery và Cloudflare R2,
+        nơi xử lý thông tin kết nối tạm thời (như địa chỉ IP và đường dẫn tệp) để phân phối bản cập nhật
+        ổn định.
       </li>
     </ul>
     <p>
@@ -90,7 +107,9 @@
       &middot;
       <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Quyền riêng tư Firebase</a>
       &middot;
-      <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" target="_blank" rel="noopener noreferrer">Chính sách bảo mật Unity</a>.
+      <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" target="_blank" rel="noopener noreferrer">Chính sách bảo mật Unity</a>
+      &middot;
+      <a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener noreferrer">Chính sách bảo mật Cloudflare</a>.
     </p>
 
     <h2>3. Mục đích sử dụng dữ liệu</h2>
@@ -112,13 +131,19 @@
     <h2>5. Lưu giữ, kiểm soát &amp; Yêu cầu xóa dữ liệu</h2>
     <ul>
       <li>
-        <strong>Dữ liệu lưu trên máy:</strong> Bạn có thể xóa toàn bộ dữ liệu game lưu cục bộ bất cứ lúc
-        nào bằng cách xóa dữ liệu ứng dụng trong Cài đặt Android hoặc gỡ cài đặt Trò chơi.
+        <strong>Xóa tài khoản &amp; dữ liệu đám mây ngay trong game:</strong> Bạn có thể xóa vĩnh viễn tài
+        khoản trò chơi, bản ghi xác thực Firebase và tiến trình lưu trên Cloud Firestore bất cứ lúc nào tại
+        <strong>Cài đặt &rarr; Thông tin &amp; Pháp lý &rarr; Xóa tài khoản</strong>. Để chống gian lận
+        lặp biên lai và đáp ứng nghĩa vụ kế toán/thuế, mã giao dịch cửa hàng đã quyết toán được giữ lại ở
+        dạng ẩn danh, không còn gắn với danh tính tài khoản của bạn.
       </li>
       <li>
-        <strong>Dữ liệu đám mây &amp; email hỗ trợ:</strong> Khi tính năng Cloud Save được bật hoặc khi
-        bạn từng gửi email hỗ trợ, bạn có thể yêu cầu xóa dữ liệu liên quan bất cứ lúc nào theo hướng
-        dẫn tại <a href="support.html#data-deletion">Trang Hỗ trợ &amp; Xóa dữ liệu</a>.
+        <strong>Yêu cầu xóa qua web / email:</strong> Nếu bạn đã gỡ Trò chơi hoặc muốn xóa lịch sử email
+        hỗ trợ, hãy làm theo hướng dẫn tại <a href="support.html#data-deletion">Trang Hỗ trợ &amp; Xóa dữ liệu</a>.
+      </li>
+      <li>
+        <strong>Dữ liệu cục bộ trên thiết bị:</strong> Bạn cũng có thể xóa bộ nhớ đệm và tùy chọn cục bộ
+        trong phần Cài đặt Android &rarr; Ứng dụng &rarr; Bộ nhớ &rarr; Xóa dữ liệu hoặc gỡ Trò chơi.
       </li>
       <li>
         <strong>Tắt quảng cáo cá nhân hóa:</strong> Bạn có thể đặt lại hoặc xóa Android Advertising ID
@@ -153,6 +178,7 @@
       <a href="index.html">Trang chủ</a>
       <a href="privacy.html">Privacy Policy (EN)</a>
       <a href="privacy-vi.html">Chính sách bảo mật (VI)</a>
+      <a href="terms.html">Điều khoản sử dụng</a>
       <a href="support.html">Hỗ trợ &amp; Xóa dữ liệu</a>
       <a href="credits.html">Giấy phép nguồn mở</a>
     </div>
